@@ -99,6 +99,7 @@ const navItems = [
   { label: 'Depoimentos', to: { path: '/', hash: '#depoimentos' } },
   { label: 'Ver Planos', to: { path: '/', hash: '#planos' } },
   { label: 'Blog', to: { path: '/blog/' } },
+  { label: 'Contato', to: { path: '/contato/' } },
 ]
 
 const year = new Date().getFullYear()
