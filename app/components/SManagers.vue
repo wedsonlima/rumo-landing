@@ -13,6 +13,10 @@
             Descubra como transformar suas metas comerciais em ações práticas
             sem a burocracia de planilhas ou a dependência de suporte técnico.
           </p>
+          <p class="s-managers__description">
+            Se você está organizando as metas do time, veja <NuxtLink to="/blog/metas-de-vendas-por-vendedor/" class="s-managers__guide-link">como definir metas por vendedor</NuxtLink>
+            e baixe a <NuxtLink to="/blog/planilha-de-metas-de-vendas/" class="s-managers__guide-link">planilha de metas de vendas</NuxtLink>.
+          </p>
         </div>
 
         <Accordion
@@ -135,6 +139,10 @@ const accordionItems = [
 
 .s-managers__description {
   @apply font-sans font-normal text-sm text-gray-11 leading-[1.4];
+}
+
+.s-managers__guide-link {
+  @apply text-gray-12 underline underline-offset-4 hover:text-primary;
 }
 
 /* ── Accordion ───────────────────────────────────────────── */
