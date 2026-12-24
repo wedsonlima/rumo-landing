@@ -56,6 +56,7 @@ const faqs = [
         <Accordion
           type="single"
           collapsible
+          :unmount-on-hide="false"
           default-value="item-1"
           class="s-faq__accordion"
         >

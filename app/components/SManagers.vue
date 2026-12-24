@@ -21,6 +21,7 @@
 
         <Accordion
           v-model="activeItem"
+          :unmount-on-hide="false"
           type="single"
           class="s-managers__accordion"
         >
