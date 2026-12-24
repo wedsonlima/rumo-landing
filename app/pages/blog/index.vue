@@ -30,7 +30,7 @@ import { articles } from '~/data/articles'
 // Mais recente primeiro. Empate mantém a ordem do registro.
 const sorted = [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
 
-const { siteUrl } = useSeoPage({
+const { siteUrl, url } = useSeoPage({
   title: 'Blog Rumo: metas, campanhas e premiação de vendedores',
   description: 'Guias práticos sobre metas de vendas, campanhas de incentivo, ranking, gamificação e premiação de vendedores para gestores comerciais.',
   path: '/blog/',
@@ -43,8 +43,8 @@ useHead({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Início', item: siteUrl },
-        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${siteUrl}/blog` },
+        { '@type': 'ListItem', position: 1, name: 'Início', item: `${siteUrl}/` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: url },
       ],
     }),
   }],
