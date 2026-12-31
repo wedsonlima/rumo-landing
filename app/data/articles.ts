@@ -119,7 +119,7 @@ export const articles: Article[] = [
       'Baixe uma planilha de metas de vendas por vendedor com realizado, percentual e ranking automáticos. E saiba quando a planilha deixa de dar conta.',
     category: 'Planilha',
     publishedAt: '2026-09-16',
-    updatedAt: '2026-09-16',
+    updatedAt: '2026-12-30',
     readingMinutes: 4,
     related: ['metas-de-vendas-por-vendedor', 'gamificacao-de-vendas'],
     rumo: {
