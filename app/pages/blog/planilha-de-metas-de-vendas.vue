@@ -24,6 +24,12 @@
       até 30 vendedores e uma aba de lançamento diário. Todas as fórmulas estão abertas para você
       ajustar.
     </p>
+    <p>
+      Antes de começar, apague os lançamentos de exemplo e os dados de nome, loja, meta e código
+      na aba Metas, sem excluir as fórmulas. Informe as datas do período e os dias úteis restantes
+      (célula E3). Cada vendedor precisa de um código numérico único: use o mesmo código nos
+      lançamentos, mesmo se houver vendedores com o mesmo nome.
+    </p>
     <a :href="downloadUrl" class="r-download" download>
       Baixar planilha (.xlsx)
     </a>
@@ -37,6 +43,7 @@
         </thead>
         <tbody>
           <tr><td>Vendedor</td><td>Gestor</td><td>Nome ou apelido</td></tr>
+          <tr><td>Código do vendedor</td><td>Gestor</td><td>Número inteiro único, usado nos lançamentos</td></tr>
           <tr><td>Loja</td><td>Gestor</td><td>Recorte do ranking</td></tr>
           <tr><td>Meta do mês</td><td>Gestor</td><td>Valor definido pelo histórico e pela sazonalidade</td></tr>
           <tr><td>Realizado</td><td>Fórmula</td><td>Soma dos lançamentos diários do vendedor</td></tr>
@@ -49,6 +56,11 @@
       </table>
     </div>
     <p>
+      Na linha Total, o percentual é calculado sobre a meta do time. A coluna Falta soma o que
+      falta para cada vendedor: o excedente de um não compensa a meta de outro. O ritmo do
+      time usa essa soma.
+    </p>
+    <p>
       A coluna que mais muda o comportamento é o ritmo necessário por dia. Ela transforma "faltam R$
       12 mil" em "preciso vender R$ 1.090 por dia até o dia 30". O vendedor consegue carregar esse
       número na cabeça.
@@ -56,10 +68,10 @@
 
     <h2 id="como-usar">Como usar no dia a dia</h2>
     <ol>
-      <li>Na aba <strong>Metas</strong>, preencha nome, loja e meta de cada vendedor no dia 1.</li>
-      <li>Informe o início e o fim do período e quantos dias úteis o mês tem. Só os lançamentos dentro do período contam.</li>
-      <li>Na aba <strong>Lançamentos</strong>, registre cada venda: data, vendedor, valor. Uma linha por venda ou o total do dia.</li>
-      <li>Atualize a célula de dias úteis restantes uma vez por dia. As colunas de ritmo e faixa recalculam sozinhas.</li>
+      <li>Na aba <strong>Metas</strong>, limpe os exemplos em A7:C36 e J7:J36. Preencha nome, loja, meta e um código numérico único por vendedor.</li>
+      <li>Informe o início e o fim do período (B5 e E5), os dias úteis do mês (B3) e os dias úteis restantes (E3). Só os lançamentos dentro do período contam.</li>
+      <li>Na aba <strong>Lançamentos</strong>, limpe os exemplos em A4:D403. Registre cada venda: data, código do vendedor e valor. Confira se o nome que aparece na última coluna corresponde ao vendedor.</li>
+      <li>Atualize E3 uma vez por dia. O ritmo necessário usa os dias úteis restantes; B3 serve apenas como referência.</li>
       <li>Mande a foto ou o PDF da aba Metas para o grupo do time em horário fixo. Todo dia.</li>
     </ol>
     <p>
